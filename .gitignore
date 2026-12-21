@@ -1,0 +1,18 @@
+# Derleme çıktıları
+build/
+cmake-build-*/
+out/
+*.o
+*.obj
+*.exe
+bulasik
+
+# IDE
+.vs/
+.vscode/
+.idea/
+CMakeSettings.json
+
+# Çalışma zamanı dosyaları
+bulasik_gecmisi.csv
+test_gecmis.csv
